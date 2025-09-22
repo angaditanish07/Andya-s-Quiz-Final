@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-success {
+    @apply bg-success-600 hover:bg-success-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-danger {
+    @apply bg-danger-600 hover:bg-danger-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent bg-gray-900 text-white;
+  }
+  
+  .card {
+    @apply bg-black rounded-lg border border-gray-800 p-6;
+  }
+  
+  .timer {
+    @apply text-2xl font-bold text-danger-600;
+  }
+  
+  .option-button {
+    @apply w-full p-4 text-left border-2 border-gray-800 rounded-lg hover:border-primary-500 hover:bg-gray-800 transition-colors duration-200;
+  }
+  
+  .option-button.selected {
+    @apply border-primary-500 bg-gray-800;
+  }
+  
+  .option-button.correct {
+    @apply border-success-500 bg-gray-800;
+  }
+  
+  .option-button.incorrect {
+    @apply border-danger-500 bg-gray-800;
+  }
+}
