@@ -268,3 +268,6 @@ This project is licensed under the MIT License.
 - MongoDB for the database
 - Tailwind CSS for styling
 - All contributors and testers
+
+
+Owner: Tanish Rabindra Angadi
